@@ -26,7 +26,8 @@ phase is under way: the calendar view, reminders (in the app and as notification
 and card templates and copies are done; sharing boards comes next. What's planned and why is in the [design document](docs/DESIGN.md#4-feature-scope-by-phase).
 
 Releases are tagged `vX.Y.Z`, and each one publishes a multi-architecture container image to
-`ghcr.io/runlevel-six/chrysalis`.
+`ghcr.io/runlevel-six/chrysalis`. What changed in each release is in the [changelog](CHANGELOG.md), and how one is
+cut is in [Cut a release](docs/how-to/release.md).
 
 ## What it does
 

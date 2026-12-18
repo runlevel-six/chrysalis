@@ -47,6 +47,11 @@ below pick out what each kind of reader needs first; every page is listed once u
 3. [How sync and offline work](explanation/sync-and-offline.md): live changes across devices, and read-only offline.
 4. [How backups work](explanation/backups.md): consistent snapshots, retention, and the CronJob trade-off.
 
+### Release it
+
+1. [Cut a release](how-to/release.md): choose the version, update the [changelog](../CHANGELOG.md), tag the merge
+   commit, check the image and deploy it.
+
 ## All pages
 
 | Page | Kind | What it covers |
@@ -67,3 +72,4 @@ below pick out what each kind of reader needs first; every page is listed once u
 | [Branding](reference/branding.md) | Reference | `CHRYSALIS_BRANDING_DIR`: theme schema, contrast checks, icon and name |
 | [Back up and restore](how-to/back-up-and-restore.md) | How-to | Daily backups, backing up by hand, and restoring with Compose or Kubernetes |
 | [How backups work](explanation/backups.md) | Explanation | What a backup holds, how it stays consistent, retention, and the CronJob trade-off |
+| [Cut a release](how-to/release.md) | How-to | Choose the version, update the changelog, tag `vX.Y.Z`, check the image and deploy |
